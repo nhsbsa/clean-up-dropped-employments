@@ -621,6 +621,7 @@ html[data-theme='dark'] .errorHighlight{
   .errorTxt{
     color: #ff6b6b;
     text-decoration: underline;
+    cursor: pointer;
     &:hover {
         text-decoration: none !important;
     }
