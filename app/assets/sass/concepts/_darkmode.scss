@@ -622,7 +622,7 @@ html[data-theme='dark'] .errorHighlight{
     color: #ff6b6b;
     text-decoration: underline;
     &:hover {
-        text-decoration: none;
+        text-decoration: none !important;
     }
   }
   > td:first-child {
