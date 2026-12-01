@@ -620,6 +620,10 @@ html[data-theme='dark'] .nhsuk-error-summary {
 html[data-theme='dark'] .errorHighlight{
   .errorTxt{
     color: #ff6b6b;
+    text-decoration: underline;
+    &:hover {
+        text-decoration: none;
+    }
   }
   > td:first-child {
     box-shadow: inset 4px 0 0 #ff6b6b;
