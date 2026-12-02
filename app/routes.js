@@ -62,6 +62,8 @@ router.use('/concept-haloticket-v3', require('./views/concept-haloticket-v3/_rou
 router.use('/concept-haloticket-testing', require('./views/concept-haloticket-testing/_routes'));
 router.use('/iteration-2', require('./views/iteration-2/_routes'));
 router.use('/iteration-3', require('./views/iteration-3/_routes'));
+router.use('/iteration-3-1', require('./views/iteration-3-1/_routes'));
+router.use('/iteration-4', require('./views/iteration-4/_routes'));
 router.use('/concept-dashboard', require('./views/concept-dashboard/_routes'));
 router.use('/concept-darkmode', require('./views/concept-darkmode/_routes'));
 router.use('/concept-ticketmanage', require('./views/concept-ticketmanage/_routes'));

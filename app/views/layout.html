@@ -2242,6 +2242,239 @@
 </div>
 {% endset %}
 
+{% set serviceHistoryTableV3 %} <!-- Used in iteration 1.3 onwards, halo ticket and ticket management prototypes -->
+<div class="nhsuk-hint">You can scroll left and right to see all columns if the table does not fit on your screen</div>
+<div class="nhsuk-scrollable-pane" id="tableScrollSh" aria-label="Service History" tabindex="0">
+  <table class="nhsuk-table employment-table" data-button-id="toggleRowsBtn_1"
+      id="table-service-history" data-desc="true" data-orderbycolumnno="0,2">
+      <caption class="nhsuk-u-visually-hidden">Service History records for the selected member
+      </caption>
+      <thead class="nhsuk-table__head">
+          <tr>
+              <th scope="col" class="shEmpID nhsuk-table__header nhsuk-u-font-size-14">Employment ID</th>
+              <th scope="col" class="shRef nhsuk-table__header nhsuk-u-font-size-14">Personnel Reference</th>
+              <th scope="col" class="shScheme nhsuk-table__header nhsuk-u-font-size-14">Scheme code</th>
+              <th scope="col" class="shStart nhsuk-table__header nhsuk-u-font-size-14">Start date</th>
+              <th scope="col" class="shEnd nhsuk-table__header nhsuk-u-font-size-14">End date</th>
+              <th scope="col" class="shUp nhsuk-table__header nhsuk-u-font-size-14">Last updated</th>
+              <th scope="col" class="shMem nhsuk-table__header nhsuk-u-font-size-14">Member status</th>
+              <th scope="col" class="shErc nhsuk-table__header nhsuk-u-font-size-14">End reason code</th>
+              <th scope="col" class="shG nhsuk-table__header nhsuk-u-font-size-14">Group</th>
+          </tr>
+      </thead>
+      <tbody class="nhsuk-table__body">
+          <tr id="service-history-row-6" class="nhsuk-table__row rows-sh hidden-row-sh">
+              <td class="shEmpID nhsuk-table__cell nhsuk-u-font-size-14" data-sort-value="6">
+                  6
+              </td>
+              <td class="shRef nhsuk-table__cell nhsuk-u-font-size-14">
+                  21825586
+              </td>
+              <td class="shScheme nhsuk-table__cell nhsuk-u-font-size-14" data-sort-value="2008 Section">
+                  2008 Section
+              </td>
+              <td class="shStart nhsuk-table__cell nhsuk-u-font-size-14" data-sort-value="2015-04-01">
+                  01/04/2015
+              </td>
+              <td class="shEnd nhsuk-table__cell nhsuk-u-font-size-14" data-sort-value="2022-03-31">
+                  31/03/2022
+              </td>
+              <td class="shUp nhsuk-table__cell nhsuk-u-font-size-14"
+                  data-sort-value="2022-03-31T00:00:00">
+                  31/03/2022
+              </td>
+              <td class="shMem nhsuk-table__cell nhsuk-u-font-size-14" data-sort-value="Active">
+                  Active
+              </td>
+              <td class="shErc nhsuk-table__cell nhsuk-u-font-size-14" data-sort-value="15">
+                  15
+              </td>
+              <td class="shG nhsuk-table__cell nhsuk-u-font-size-14" data-sort-value="1">
+                  1
+              </td>
+          </tr>
+          <tr id="service-history-row-5" class="nhsuk-table__row rows-sh hidden-row-sh">
+              <td class="shEmpID nhsuk-table__cell nhsuk-u-font-size-14" data-sort-value="5">
+                  5
+              </td>
+              <td class="shRef nhsuk-table__cell nhsuk-u-font-size-14">
+                  21825586-4
+              </td>
+              <td class="shScheme nhsuk-table__cell nhsuk-u-font-size-14" data-sort-value="2015 Scheme">
+                  2015 Scheme
+              </td>
+              <td class="shStart nhsuk-table__cell nhsuk-u-font-size-14" data-sort-value="2022-04-01">
+                  01/04/2022
+              </td>
+              <td class="shEnd nhsuk-table__cell nhsuk-u-font-size-14" data-sort-value="2024-05-29">
+                  29/05/2024
+              </td>
+              <td class="shUp nhsuk-table__cell nhsuk-u-font-size-14"
+                  data-sort-value="2024-05-29T00:00:00">
+                  29/05/2024
+              </td>
+              <td class="shMem nhsuk-table__cell nhsuk-u-font-size-14" data-sort-value="Active">
+                  Active
+              </td>
+              <td class="shErc nhsuk-table__cell nhsuk-u-font-size-14" data-sort-value="01">
+                  01
+              </td>
+              <td class="shG nhsuk-table__cell nhsuk-u-font-size-14" data-sort-value="2">
+                  2
+              </td>
+          </tr>
+          <tr id="service-history-row-3" class="nhsuk-table__row rows-sh hidden-row-sh">
+              <td class="shEmpID nhsuk-table__cell nhsuk-u-font-size-14" data-sort-value="3">
+                  3
+              </td>
+              <td class="shRef nhsuk-table__cell nhsuk-u-font-size-14">
+                  21825586-4
+              </td>
+              <td class="shScheme nhsuk-table__cell nhsuk-u-font-size-14" data-sort-value="2008 Section">
+                  2008 Section
+              </td>
+              <td class="shStart nhsuk-table__cell nhsuk-u-font-size-14" data-sort-value="2018-04-02">
+                  02/04/2018
+              </td>
+              <td class="shEnd nhsuk-table__cell nhsuk-u-font-size-14" data-sort-value="2022-03-31">
+                  31/03/2022
+              </td>
+              <td class="shUp nhsuk-table__cell nhsuk-u-font-size-14"
+                  data-sort-value="2022-03-31T00:00:00">
+                  31/03/2022
+              </td>
+              <td class="shMem nhsuk-table__cell nhsuk-u-font-size-14" data-sort-value="Active">
+                  Active
+              </td>
+              <td class="shErc nhsuk-table__cell nhsuk-u-font-size-14" data-sort-value="15">
+                  15
+              </td>
+              <td class="shG nhsuk-table__cell nhsuk-u-font-size-14" data-sort-value="1">
+                  1
+              </td>
+          </tr>
+          <tr id="service-history-row-2" class="nhsuk-table__row rows-sh hidden-row-sh">
+              <td class="shEmpID nhsuk-table__cell nhsuk-u-font-size-14" data-sort-value="2">
+                  2
+              </td>
+              <td class="shRef nhsuk-table__cell nhsuk-u-font-size-14">
+                21825586
+              </td>
+              <td class="shScheme nhsuk-table__cell nhsuk-u-font-size-14" data-sort-value="2015 Scheme">
+                  2015 Scheme
+              </td>
+              <td class="shStart nhsuk-table__cell nhsuk-u-font-size-14" data-sort-value="2022-04-01">
+                  01/04/2022
+              </td>
+              <td class="shEnd nhsuk-table__cell nhsuk-u-font-size-14" data-sort-value="">
+                  <span id="service-history-error-msg-ENDDTE-2" class="nhsuk-u-visually-hidden">No
+                      data</span>
+                  -
+              </td>
+              <td class="shUp nhsuk-table__cell nhsuk-u-font-size-14"
+                  data-sort-value="2025-03-31T00:00:00">
+                  31/03/2025
+              </td>
+              <td class="shMem nhsuk-table__cell nhsuk-u-font-size-14" data-sort-value="Active">
+                  Active
+              </td>
+              <td class="shErc nhsuk-table__cell nhsuk-u-font-size-14" data-sort-value="05">
+                  05
+              </td>
+              <td class="shG nhsuk-table__cell nhsuk-u-font-size-14" data-sort-value="2">
+                  2
+              </td>
+          </tr>
+          <tr id="shError" class="nhsuk-table__row flagged-row errorHighlight" role="row">
+              <td class="shEmpID nhsuk-table__cell nhsuk-u-font-size-14" data-sort-value="1">
+                1
+              </td>
+              <td class="shRef nhsuk-table__cell nhsuk-u-font-size-14">
+                21825586
+              </td>
+              <td class="shScheme nhsuk-table__cell nhsuk-u-font-size-14" data-sort-value="2008 Section">
+                  2008 Section
+              </td>
+              <td class="shStart nhsuk-table__cell nhsuk-u-font-size-14" data-sort-value="2009-12-21">
+                  21/12/2009
+              </td>
+              <td class="shEnd nhsuk-table__cell nhsuk-u-font-size-14" data-sort-value="2022-03-31">
+                  31/03/2022
+              </td>
+              <td class="error-cell shUp nhsuk-table__cell nhsuk-u-font-size-14" data-error-fields="UPDDTE"
+                  data-error-values="2022-03-31" data-sort-value="2022-03-31T00:00:00">
+                  <a href="#ed-id-1-issue" class="errorTxt">
+                    <span id="service-history-error-msg-UPDDTE-1" class="nhsuk-u-visually-hidden">
+                      Error: 31/03/2022 The latest pension contribution end date must match the
+                      service history last updated column for the same employment ID
+                    </span>
+                    31/03/2022
+                  </a>
+              </td>
+              <td class="shMem nhsuk-table__cell nhsuk-u-font-size-14" data-sort-value="Active">
+                  Active
+              </td>
+              <td class="shErc nhsuk-table__cell nhsuk-u-font-size-14" data-sort-value="15">
+                  15
+              </td>
+              <td class="shG nhsuk-table__cell nhsuk-u-font-size-14" data-sort-value="1">
+                  1
+              </td>
+          </tr>
+      </tbody>
+  </table>
+</div>
+{% endset %}
+{% set linkedEmploymentTableV3 %} <!-- Used in iteration 1.3 onwards, halo ticket and ticket management prototypes -->
+<div class="nhsuk-hint">You can scroll left and right to see all columns if the table does not fit on your screen</div>
+<div class="nhsuk-scrollable-pane" id="tableScrollLe" aria-label="Linked Employments" tabindex="0">
+    <table class="nhsuk-table" role="table">
+      <caption class="nhsuk-u-visually-hidden">Linked Employments records for the selected member
+      </caption>
+      <thead class="nhsuk-table__head">
+          <tr>
+              <th scope="col" class="lePre nhsuk-table__header nhsuk-u-font-size-14">Pre-remedy employment
+                  ID</th>
+              <th scope="col" class="leRem nhsuk-table__header nhsuk-u-font-size-14"> Remedy employment ID
+              </th>
+              <th scope="col" class="lePost nhsuk-table__header nhsuk-u-font-size-14">Post-remedy employment
+                  ID</th>
+          </tr>
+      </thead>
+      <tbody class="nhsuk-table__body">
+          <tr id="emp-linked-row-0" class="nhsuk-table__row rows-le hidden-row-le">
+              <td class="lePre nhsuk-table__cell nhsuk-u-font-size-14" data-sort-value="0">
+                  0
+              </td>
+              <td class="leRem nhsuk-table__cell nhsuk-u-font-size-14" data-sort-value="3">
+                  3
+              </td>
+              <td class="lePost nhsuk-table__cell nhsuk-u-font-size-14" data-sort-value="5">
+                  5
+              </td>
+          </tr>
+          <tr id="leError" class="nhsuk-table__row flagged-row errorHighlight" role="row">
+              <td class="error-cell lePre nhsuk-table__cell nhsuk-u-font-size-14"
+                  data-error-fields="OLDEMPID" data-error-values="1" data-sort-value="1">
+                  <a href="#le-issue-1" class="errorTxt">
+                    <span id="emp-linked-error-msg-OLDEMPID-1" class="nhsuk-u-visually-hidden">
+                      Error: Linked employment mismatch. Check [SH and LE]
+                    </span>
+                    1
+                  </a>
+              </td>
+              <td class="leRem nhsuk-table__cell nhsuk-u-font-size-14" data-sort-value="6">
+                  6
+              </td>
+              <td class="lePost nhsuk-table__cell nhsuk-u-font-size-14" data-sort-value="2">
+                  2
+              </td>
+          </tr>
+      </tbody>
+  </table>
+</div>
+{% endset %}
+
 
 <!-- ***********************************************
 
