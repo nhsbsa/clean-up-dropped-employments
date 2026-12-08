@@ -144,6 +144,9 @@
         animation: highlight-row 3s ease-out;
         scroll-margin-top: 80px;
     }
+    .nhsuk-task-list__hint{
+        color: $nhsuk-text-colour;
+    }
 }
 .nhsuk-issue-link__cell{
     a{
