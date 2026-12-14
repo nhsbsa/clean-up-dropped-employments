@@ -2242,7 +2242,7 @@
 </div>
 {% endset %}
 
-{% set serviceHistoryTableV3 %} <!-- Used in iteration 1.3 onwards, halo ticket and ticket management prototypes -->
+{% set serviceHistoryTableV3 %} <!-- Used in iteration 3.1 onwards, halo ticket and ticket management prototypes -->
 <div class="nhsuk-hint">You can scroll left and right to see all columns if the table does not fit on your screen</div>
 <div class="nhsuk-scrollable-pane" id="tableScrollSh" aria-label="Service History" tabindex="0">
   <table class="nhsuk-table employment-table" data-button-id="toggleRowsBtn_1"
@@ -2425,7 +2425,7 @@
   </table>
 </div>
 {% endset %}
-{% set linkedEmploymentTableV3 %} <!-- Used in iteration 1.3 onwards, halo ticket and ticket management prototypes -->
+{% set linkedEmploymentTableV3 %} <!-- Used in iteration 3.1 onwards, halo ticket and ticket management prototypes -->
 <div class="nhsuk-hint">You can scroll left and right to see all columns if the table does not fit on your screen</div>
 <div class="nhsuk-scrollable-pane" id="tableScrollLe" aria-label="Linked Employments" tabindex="0">
     <table class="nhsuk-table" role="table">
@@ -2468,6 +2468,59 @@
               </td>
               <td class="lePost nhsuk-table__cell nhsuk-u-font-size-14" data-sort-value="2">
                   2
+              </td>
+          </tr>
+      </tbody>
+  </table>
+</div>
+{% endset %}
+{% set protectionTable %} <!-- Used in iteration 3.2 onwards, halo ticket and ticket management prototypes -->
+<div class="nhsuk-hint">You can scroll left and right to see all columns if the table does not fit on your screen</div>
+<div class="nhsuk-scrollable-pane" id="tableScrollPt" aria-label="Protection Table" tabindex="0">
+    <table class="nhsuk-table" role="table">
+      <caption class="nhsuk-u-visually-hidden">Protection Table records for the selected member
+      </caption>
+      <thead class="nhsuk-table__head">
+          <tr>
+              <th scope="col" class="ptSchemePre nhsuk-table__header nhsuk-u-font-size-14">Scheme code before transition</th>
+              <th scope="col" class="ptNpa nhsuk-table__header nhsuk-u-font-size-14">Normal pension age</th>
+              <th scope="col" class="ptNpd nhsuk-table__header nhsuk-u-font-size-14">Normal pension date</th>
+              <th scope="col" class="ptTop nhsuk-table__header nhsuk-u-font-size-14">Type of protection</th>
+              <th scope="col" class="ptExp nhsuk-table__header nhsuk-u-font-size-14">Expiry date</th>
+              <th scope="col" class="ptRemEl nhsuk-table__header nhsuk-u-font-size-14">Remedy eligible</th>
+              <th scope="col" class="ptElRsn nhsuk-table__header nhsuk-u-font-size-14">Eligibility reason</th>
+              <th scope="col" class="ptElEnd nhsuk-table__header nhsuk-u-font-size-14">Eligibility end date</th>
+              <th scope="col" class="ptOrig nhsuk-table__header nhsuk-u-font-size-14">Original protection type</th>
+          </tr>
+      </thead>
+      <tbody class="nhsuk-table__body">
+          <tr id="emp-linked-row-0" class="nhsuk-table__row rows-le hidden-row-le">
+              <td class="ptSchemePre nhsuk-table__cell nhsuk-u-font-size-14" data-sort-value="0">
+                2008
+              </td>
+              <td class="ptNpa nhsuk-table__cell nhsuk-u-font-size-14" data-sort-value="3">
+                65
+              </td>
+              <td class="ptNpd nhsuk-table__cell nhsuk-u-font-size-14" data-sort-value="5">
+                19/02/2053
+              </td>
+              <td class="ptTop nhsuk-table__cell nhsuk-u-font-size-14" data-sort-value="5">
+                McCloud
+              </td>
+              <td class="ptExp nhsuk-table__cell nhsuk-u-font-size-14" data-sort-value="5">
+                31/03/2022
+              </td>
+              <td class="ptRemEl nhsuk-table__cell nhsuk-u-font-size-14" data-sort-value="5">
+                Yes
+              </td>
+              <td class="ptElRsn nhsuk-table__cell nhsuk-u-font-size-14" data-sort-value="5">
+                NHS Pensionable service
+              </td>
+              <td class="ptElEnd nhsuk-table__cell nhsuk-u-font-size-14" data-sort-value="5">
+                31/03/2022
+              </td>
+              <td class="ptOrig nhsuk-table__cell nhsuk-u-font-size-14" data-sort-value="5">
+                None
               </td>
           </tr>
       </tbody>

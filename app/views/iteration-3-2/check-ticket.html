@@ -268,7 +268,7 @@
                     {% if (data['contactNumber']) %}
                     {{ data['contactNumber']}}
                     {% else %}
-                    Contact number not entered
+                    Not provided
                     {% endif %}
                 </dd>
                 <dd class="nhsuk-summary-list__actions">
@@ -285,7 +285,7 @@
                     {% if (data['additionalDsc']) %}
                     {{ data['additionalDsc']}}
                     {% else %}
-                    Additional description not entered
+                    Not provided
                     {% endif %}
                 </dd>
                 <dd class="nhsuk-summary-list__actions">
@@ -309,7 +309,7 @@
                     {{ fileName }}{% if not loop.last %}<br>{% endif %}
                     {% endfor %}
                     {% else %}
-                    No files uploaded
+                    Not provided
                     {% endif %}
                 </dd>
                 <dd class="nhsuk-summary-list__actions">

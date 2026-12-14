@@ -181,6 +181,14 @@
                                     Linked employments [LE]
                                 </label>
                             </div>
+
+                            <div class="nhsuk-checkboxes__item">
+                                <input class="nhsuk-checkboxes__input" id="protectionTable-flt-checkbox" name="tables"
+                                    type="checkbox" value="protectionTable" checked>
+                                <label class="nhsuk-label nhsuk-checkboxes__label" for="protectionTable-flt-checkbox">
+                                    Protection table [PT]
+                                </label>
+                            </div>
                         </div>
                     </fieldset>
                 </div>
@@ -270,6 +278,14 @@
                                     value="linkedEmployment">
                                 <label class="nhsuk-label nhsuk-checkboxes__label" for="linkedEmployment-checkbox">
                                     Linked employments [LE]
+                                </label>
+                            </div>
+                            <div class="nhsuk-checkboxes__item">
+                                <input class="nhsuk-checkboxes__input compare-checkboxes__input"
+                                    id="protectionTable-checkbox" name="protectionTable" type="checkbox"
+                                    value="protectionTable">
+                                <label class="nhsuk-label nhsuk-checkboxes__label" for="protectionTable-checkbox">
+                                    Protection table [PT]
                                 </label>
                             </div>
                         </div>
@@ -1155,7 +1171,7 @@
         PROTECTION TABLE
         ***************** -->
 
-        <details class="nhsuk-details nhsuk-expander" id="linkedEmployment">
+        <details class="nhsuk-details nhsuk-expander" id="protectionTable">
             <summary class="nhsuk-details__summary">
                 <span class="nhsuk-details__summary-text">
                     Protection Table [PT]
@@ -1169,7 +1185,7 @@
                     Customise data set
                 </button>
                 <div id="pt-panel-data" hidden>
-                    <form id="le-table-custom-form">
+                    <form id="pt-table-custom-form">
                         <div class="nhsuk-form-group">
                             <fieldset class="nhsuk-fieldset">
                                 <legend class="nhsuk-fieldset__legend nhsuk-fieldset__legend--m">
@@ -1182,43 +1198,43 @@
                                     data-module="nhsuk-checkboxes">
 
                                     <div class="nhsuk-checkboxes__item">
-                                        <input class="nhsuk-checkboxes__input" id="ptScheme-checkbox" name="ptScheme"
+                                        <input class="nhsuk-checkboxes__input" id="ptSchemePre-checkbox" name="ptSchemePre"
                                             type="checkbox" value="columns" checked>
                                         <label class="nhsuk-label nhsuk-checkboxes__label nhsuk-u-font-size-14"
-                                            for="ptScheme-checkbox">
-                                            Scheme Code Before Transition
+                                            for="ptSchemePre-checkbox">
+                                            Scheme code before transition
                                         </label>
                                     </div>
                                     <div class="nhsuk-checkboxes__item">
-                                        <input class="nhsuk-checkboxes__input" id="ptNormAge-checkbox" name="ptNormAge"
+                                        <input class="nhsuk-checkboxes__input" id="ptNpa-checkbox" name="ptNpa"
                                             type="checkbox" value="columns" checked>
                                         <label class="nhsuk-label nhsuk-checkboxes__label nhsuk-u-font-size-14"
-                                            for="ptNormAge-checkbox">
-                                            Normal Pension Age
+                                            for="ptNpa-checkbox">
+                                            Normal pension age
                                         </label>
                                     </div>
                                     <div class="nhsuk-checkboxes__item">
-                                        <input class="nhsuk-checkboxes__input" id="ptNormDate-checkbox" name="ptNormDate"
+                                        <input class="nhsuk-checkboxes__input" id="ptNpd-checkbox" name="ptNpd"
                                             type="checkbox" value="columns" checked>
                                         <label class="nhsuk-label nhsuk-checkboxes__label nhsuk-u-font-size-14"
-                                            for="ptNormDate-checkbox">
-                                            Normal Pension Date
+                                            for="ptNpd-checkbox">
+                                            Normal pension date
                                         </label>
                                     </div>
                                     <div class="nhsuk-checkboxes__item">
-                                        <input class="nhsuk-checkboxes__input" id="ptType-checkbox" name="ptType"
+                                        <input class="nhsuk-checkboxes__input" id="ptTop-checkbox" name="ptTop"
                                             type="checkbox" value="columns" checked>
                                         <label class="nhsuk-label nhsuk-checkboxes__label nhsuk-u-font-size-14"
-                                            for="ptType-checkbox">
-                                            Type of Protection
+                                            for="ptTop-checkbox">
+                                            Type of protection
                                         </label>
                                     </div>
                                     <div class="nhsuk-checkboxes__item">
-                                        <input class="nhsuk-checkboxes__input" id="ptExpiry-checkbox" name="ptExpiry"
+                                        <input class="nhsuk-checkboxes__input" id="ptExp-checkbox" name="ptExp"
                                             type="checkbox" value="columns" checked>
                                         <label class="nhsuk-label nhsuk-checkboxes__label nhsuk-u-font-size-14"
-                                            for="ptExpiry-checkbox">
-                                            Protection Expiry Date
+                                            for="ptExp-checkbox">
+                                            Protection expiry date
                                         </label>
                                     </div>
                                     <div class="nhsuk-checkboxes__item">
@@ -1226,7 +1242,7 @@
                                             type="checkbox" value="columns" checked>
                                         <label class="nhsuk-label nhsuk-checkboxes__label nhsuk-u-font-size-14"
                                             for="ptRemEl-checkbox">
-                                            Remedy Eligible
+                                            Remedy eligible
                                         </label>
                                     </div>
                                     <div class="nhsuk-checkboxes__item">
@@ -1234,7 +1250,7 @@
                                             type="checkbox" value="columns" checked>
                                         <label class="nhsuk-label nhsuk-checkboxes__label nhsuk-u-font-size-14"
                                             for="ptElRsn-checkbox">
-                                            Eligibility Reason
+                                            Eligibility reason
                                         </label>
                                     </div>
                                     <div class="nhsuk-checkboxes__item">
@@ -1242,7 +1258,7 @@
                                             type="checkbox" value="columns" checked>
                                         <label class="nhsuk-label nhsuk-checkboxes__label nhsuk-u-font-size-14"
                                             for="ptElEnd-checkbox">
-                                            Eligibility End Date
+                                            Eligibility end date
                                         </label>
                                     </div>
                                     <div class="nhsuk-checkboxes__item">
@@ -1250,15 +1266,7 @@
                                             type="checkbox" value="columns" checked>
                                         <label class="nhsuk-label nhsuk-checkboxes__label nhsuk-u-font-size-14"
                                             for="ptOrig-checkbox">
-                                            Orig Prot Type
-                                        </label>
-                                    </div>
-                                    <div class="nhsuk-checkboxes__item">
-                                        <input class="nhsuk-checkboxes__input" id="ptNoCon-checkbox" name="ptNoCon"
-                                            type="checkbox" value="columns" checked>
-                                        <label class="nhsuk-label nhsuk-checkboxes__label nhsuk-u-font-size-14"
-                                            for="ptNoCon-checkbox">
-                                            No Conversion
+                                            Original protection type
                                         </label>
                                     </div>
                                     
@@ -1269,11 +1277,11 @@
                         <button class="nhsuk-button" type="submit">Apply</button>
                     </form>
                 </div>
-                {{ linkedEmploymentTableV2 | safe }}
-                <nav class="nhsuk-pagination nhsuk-scroll" id="linked-employment-table-scroll-controls" role="navigation"
+                {{ protectionTable | safe }}
+                <nav class="nhsuk-pagination nhsuk-scroll" id="protection-table-scroll-controls" role="navigation"
                     aria-label="Scroll table left and right">
                     <ul class="nhsuk-list nhsuk-pagination__list">
-                        <li class="nhsuk-pagination-item--previous" id="linked-employment-table-scroll-left">
+                        <li class="nhsuk-pagination-item--previous" id="protection-table-scroll-left">
                             <a class="nhsuk-pagination__link nhsuk-pagination__link--prev">
                                 <svg class="nhsuk-icon nhsuk-icon--arrow-left" xmlns="http://www.w3.org/2000/svg"
                                     viewBox="0 0 24 24" width="16" height="16" focusable="false" aria-hidden="true">
@@ -1283,7 +1291,7 @@
                                 <span class="nhsuk-pagination__title">Scroll Left</span>
                             </a>
                         </li>
-                        <li class="nhsuk-pagination-item--next" id="linked-employment-table-scroll-right">
+                        <li class="nhsuk-pagination-item--next" id="protection-table-scroll-right">
                             <a class="nhsuk-pagination__link nhsuk-pagination__link--next">
                                 <span class="nhsuk-pagination__title">Scroll Right</span>
                                 <svg class="nhsuk-icon nhsuk-icon--arrow-right" xmlns="http://www.w3.org/2000/svg"
@@ -1327,7 +1335,7 @@
 
 
 <script src="/assets/javascript/filter.js"></script>
-<script src="/assets/javascript/customise.js"></script>
+<script src="/assets/javascript/customise-v2.js"></script>
 <script src="/assets/javascript/toggle-pagination.js"></script>
 <script src="/assets/javascript/comparison.js"></script>
 <script src="/assets/javascript/data-scroll.js"></script>

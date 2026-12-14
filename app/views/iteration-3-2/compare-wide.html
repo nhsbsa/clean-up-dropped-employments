@@ -808,6 +808,153 @@
                     </script>
                 </div>
             {% endset %}
+            {% set protectionTableData %}
+                <!-- PROTECTION TABLE -->
+                <div class="nhsuk-grid-column-one-half compareCol">
+                    <button class="nhsuk-button nhsuk-button--secondary nhsuk-button--small nhsuk-u-margin-right-4" aria-expanded="false"
+                        aria-controls="pt-panel-data" id="pt-toggle-data">
+                        Customise data set
+                    </button>
+                    <div id="pt-panel-data" hidden>
+                        <form id="pt-table-custom-form">
+                            <div class="nhsuk-form-group">
+                                <fieldset class="nhsuk-fieldset">
+                                    <legend class="nhsuk-fieldset__legend nhsuk-fieldset__legend--m">
+                                        <h2 class="nhsuk-heading-xs">
+                                            Choose which columns to display in this data set
+                                            </h1>
+                                    </legend>
+
+                                    <div class="nhsuk-checkboxes nhsuk-checkboxes--small nhsuk-checkboxes-filter"
+                                        data-module="nhsuk-checkboxes">
+
+                                        <div class="nhsuk-checkboxes__item">
+                                            <input class="nhsuk-checkboxes__input" id="ptSchemePre-checkbox" name="ptSchemePre"
+                                                type="checkbox" value="columns" checked>
+                                            <label class="nhsuk-label nhsuk-checkboxes__label nhsuk-u-font-size-14"
+                                                for="ptSchemePre-checkbox">
+                                                Scheme code before transition
+                                            </label>
+                                        </div>
+                                        <div class="nhsuk-checkboxes__item">
+                                            <input class="nhsuk-checkboxes__input" id="ptNpa-checkbox" name="ptNpa"
+                                                type="checkbox" value="columns" checked>
+                                            <label class="nhsuk-label nhsuk-checkboxes__label nhsuk-u-font-size-14"
+                                                for="ptNpa-checkbox">
+                                                Normal pension age
+                                            </label>
+                                        </div>
+                                        <div class="nhsuk-checkboxes__item">
+                                            <input class="nhsuk-checkboxes__input" id="ptNpd-checkbox" name="ptNpd"
+                                                type="checkbox" value="columns" checked>
+                                            <label class="nhsuk-label nhsuk-checkboxes__label nhsuk-u-font-size-14"
+                                                for="ptNpd-checkbox">
+                                                Normal pension date
+                                            </label>
+                                        </div>
+                                        <div class="nhsuk-checkboxes__item">
+                                            <input class="nhsuk-checkboxes__input" id="ptTop-checkbox" name="ptTop"
+                                                type="checkbox" value="columns" checked>
+                                            <label class="nhsuk-label nhsuk-checkboxes__label nhsuk-u-font-size-14"
+                                                for="ptTop-checkbox">
+                                                Type of protection
+                                            </label>
+                                        </div>
+                                        <div class="nhsuk-checkboxes__item">
+                                            <input class="nhsuk-checkboxes__input" id="ptExp-checkbox" name="ptExp"
+                                                type="checkbox" value="columns" checked>
+                                            <label class="nhsuk-label nhsuk-checkboxes__label nhsuk-u-font-size-14"
+                                                for="ptExp-checkbox">
+                                                Protection expiry date
+                                            </label>
+                                        </div>
+                                        <div class="nhsuk-checkboxes__item">
+                                            <input class="nhsuk-checkboxes__input" id="ptRemEl-checkbox" name="ptRemEl"
+                                                type="checkbox" value="columns" checked>
+                                            <label class="nhsuk-label nhsuk-checkboxes__label nhsuk-u-font-size-14"
+                                                for="ptRemEl-checkbox">
+                                                Remedy eligible
+                                            </label>
+                                        </div>
+                                        <div class="nhsuk-checkboxes__item">
+                                            <input class="nhsuk-checkboxes__input" id="ptElRsn-checkbox" name="ptElRsn"
+                                                type="checkbox" value="columns" checked>
+                                            <label class="nhsuk-label nhsuk-checkboxes__label nhsuk-u-font-size-14"
+                                                for="ptElRsn-checkbox">
+                                                Eligibility reason
+                                            </label>
+                                        </div>
+                                        <div class="nhsuk-checkboxes__item">
+                                            <input class="nhsuk-checkboxes__input" id="ptElEnd-checkbox" name="ptElEnd"
+                                                type="checkbox" value="columns" checked>
+                                            <label class="nhsuk-label nhsuk-checkboxes__label nhsuk-u-font-size-14"
+                                                for="ptElEnd-checkbox">
+                                                Eligibility end date
+                                            </label>
+                                        </div>
+                                        <div class="nhsuk-checkboxes__item">
+                                            <input class="nhsuk-checkboxes__input" id="ptOrig-checkbox" name="ptOrig"
+                                                type="checkbox" value="columns" checked>
+                                            <label class="nhsuk-label nhsuk-checkboxes__label nhsuk-u-font-size-14"
+                                                for="ptOrig-checkbox">
+                                                Original protection type
+                                            </label>
+                                        </div>
+                                        
+
+                                    </div>
+                                </fieldset>
+                            </div>
+                            <button class="nhsuk-button" type="submit">Apply</button>
+                        </form>
+                    </div>
+                    <h3 class="nhsuk-heading-s">Protection Table [PT]</h3>
+                    {{ protectionTable | safe }}
+                    <script>
+                        document.addEventListener('DOMContentLoaded', () => {
+                            const ptFormCustom = document.getElementById('pt-table-custom-form')
+
+                            if (!ptFormCustom) return
+
+                            ptFormCustom.addEventListener('submit', function (e) {
+                                e.preventDefault() // prevent page reload
+
+                                // Get all checkbox inputs in the form
+                                const checkboxes = ptFormCustom.querySelectorAll('input[value="columns"]')
+
+                                checkboxes.forEach(cb => {
+                                    const ptTableClass = cb.name
+                                    const ptTableEls = document.getElementsByClassName(ptTableClass)
+
+                                    if (!ptTableEls) return
+
+                                    // Show/hide the table based on whether the checkbox is ticked
+                                    Array.from(ptTableEls).forEach(el => {
+                                        el.style.display = cb.checked ? '' : 'none'
+                                    })
+                                })
+                            })
+                        })
+                        const toggleCustomPT = document.getElementById('pt-toggle-data');
+                        const panelPT = document.getElementById('pt-panel-data');
+
+                        toggleCustomPT.addEventListener('click', () => {
+                            const isOpen = panelPT.hasAttribute('hidden') === false;
+
+                            if (isOpen) {
+                                panelPT.setAttribute('hidden', '');
+                                toggleCustomPT.setAttribute('aria-expanded', 'false');
+                                toggleCustomPT.textContent = 'Customise data set';
+                            } else {
+                                panelPT.removeAttribute('hidden');
+                                toggleCustomPT.setAttribute('aria-expanded', 'true');
+                                toggleCustomPT.textContent = 'Hide customisable data';
+                            }
+                        });
+                    </script>
+                </div>
+            {% endset %}
+
 
             {% if data['serviceHistory'] | length > 0 and data['employmentHistory'] | length > 0 %}
                 {{ serviceHistoryData | safe }}
@@ -824,6 +971,9 @@
             {% elif data['serviceHistory'] | length > 0  and  data['linkedEmployment'] | length > 0 %}
                 {{ serviceHistoryData | safe }}
                 {{ linkedEmploymentData | safe }}
+            {% elif data['serviceHistory'] | length > 0  and  data['protectionTable'] | length > 0 %}
+                {{ serviceHistoryData | safe }}
+                {{ protectionTableData | safe }}
             {% elif data['serviceGroup'] | length > 0  and data['employmentHistory'] | length > 0 %}
                 {{ serviceGroupData | safe }}
                 {{ employmentHistoryData | safe }}
@@ -836,6 +986,9 @@
             {% elif data['serviceGroup'] | length > 0  and  data['linkedEmployment'] | length > 0 %}
                 {{ serviceGroupData | safe }}
                 {{ linkedEmploymentData | safe }}
+            {% elif data['serviceGroup'] | length > 0  and  data['protectionTable'] | length > 0 %}
+                {{ serviceGroupData | safe }}
+                {{ protectionTableData | safe }}
             {% elif data['employmentHistory'] | length > 0  and  data['contsTpp'] | length > 0 %}
                 {{ employmentHistoryData | safe }}
                 {{ contsTppData | safe }}
@@ -845,15 +998,27 @@
             {% elif data['employmentHistory'] | length > 0  and  data['linkedEmployment'] | length > 0 %}
                 {{ employmentHistoryData | safe }}
                 {{ linkedEmploymentData | safe }}
+            {% elif data['employmentHistory'] | length > 0  and  data['protectionTable'] | length > 0 %}
+                {{ employmentHistoryData | safe }}
+                {{ protectionTableData | safe }}
             {% elif data['contsTpp'] | length > 0  and  data['hoursHistory'] | length > 0 %}
                 {{ contsTppData | safe }}
                 {{ hoursHistoryData | safe }}
             {% elif data['contsTpp'] | length > 0  and  data['linkedEmployment'] | length > 0 %}
                 {{ contsTppData | safe }}
                 {{ linkedEmploymentData | safe }}
+            {% elif data['contsTpp'] | length > 0  and  data['protectionTable'] | length > 0 %}
+                {{ contsTppData | safe }}
+                {{ protectionTableData | safe }}
             {% elif data['hoursHistory'] | length > 0  and  data['linkedEmployment'] | length > 0 %}
                 {{ hoursHistoryData | safe }}
                 {{ linkedEmploymentData | safe }}
+            {% elif data['hoursHistory'] | length > 0  and  data['protectionTable'] | length > 0 %}
+                {{ hoursHistoryData | safe }}
+                {{ protectionTableData | safe }}
+            {% elif data['linkedEmployment'] | length > 0  and  data['protectionTable'] | length > 0 %}
+                {{ linkedEmploymentData | safe }}
+                {{ protectionTableData | safe }}
             {% else %}
                 <div class="nhsuk-grid-column-one-half compareCol">
                     NO DATA SETS SELECTED
